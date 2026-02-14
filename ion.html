@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>For You, My Love</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="script" href="script.js">
+</head>
+<body>
+  <a href="meme2.html" class="btn">Back Home</a>
+<header>
+<div class="hero">
+<h1>For You, My Love</h1>
+<p>
+This page exists for one reason only — because loving you is something I choose, again and again, in every lifetime.
+</p>
+<a href="her.html" class="btn">Read My Heart</a>
+</div>
+</header>
+
+<footer>
+<p>Made with love — always for you.</p>
+</footer>
+
+<script>
+    function createHeart() {
+  const heart = document.createElement('div');
+  heart.classList.add('heart');
+  heart.innerHTML = '❤';
+  heart.style.left = Math.random() * 100 + 'vw';
+  heart.style.animationDuration = (Math.random() * 3 + 4) + 's';
+  document.body.appendChild(heart);
+
+  setTimeout(() => {
+    heart.remove();
+  }, 6000);
+}
+
+setInterval(createHeart, 500);
+</script>
+
+
+</body>
+</html>
+
